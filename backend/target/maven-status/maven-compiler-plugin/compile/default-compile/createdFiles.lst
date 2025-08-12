@@ -1,0 +1,13 @@
+com\example\taskapp\config\DataLoader.class
+com\example\taskapp\controller\TaskController.class
+com\example\taskapp\security\JwtAuthFilter.class
+com\example\taskapp\repo\UserRepository.class
+com\example\taskapp\security\SecurityConfig$1.class
+com\example\taskapp\security\JwtUtils.class
+com\example\taskapp\controller\AuthController.class
+com\example\taskapp\TaskAppApplication.class
+com\example\taskapp\model\Task.class
+com\example\taskapp\security\SecurityConfig.class
+com\example\taskapp\model\User.class
+com\example\taskapp\security\UserDetailsServiceImpl.class
+com\example\taskapp\repo\TaskRepository.class

@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\repo\TaskRepository.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\TaskAppApplication.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\model\User.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\controller\AuthController.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\model\Task.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\security\JwtAuthFilter.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\controller\TaskController.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\config\DataLoader.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\repo\UserRepository.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\security\SecurityConfig.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\security\UserDetailsServiceImpl.java
+C:\Users\User\Desktop\TaskManagementSystem\backend\src\main\java\com\example\taskapp\security\JwtUtils.java

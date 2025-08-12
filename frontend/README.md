@@ -1,0 +1,1 @@
+Minimal frontend to call backend. Run `npm install` then `npm start`.
